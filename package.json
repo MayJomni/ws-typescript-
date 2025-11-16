@@ -1,0 +1,18 @@
+{
+  "name": "vehicle-typescript-project",
+  "version": "1.0.0",
+  "description": "Projet TypeScript pour l'interface Vehicle et classe Car",
+  "main": "dist/vehicle.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/vehicle.js",
+    "dev": "tsc && node dist/vehicle.js",
+    "watch": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "keywords": ["typescript", "vehicle", "class", "interface"],
+  "author": "Votre Nom",
+  "license": "MIT"
+}
