@@ -1,0 +1,9 @@
+npm i -g typescript //install ts
+npm list -g         //?ts installé globalement
+tsc --version       //version du ts
+
+tsc init  // tsconfig.json (à configurer: option)
+
+
+index.ts (du code)
+tsc index (compiler en js)  ----> index.js (node index pour exe)
